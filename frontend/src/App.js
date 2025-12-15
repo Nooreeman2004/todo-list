@@ -5,7 +5,7 @@ import { auth } from './firebase';
 import Auth from './components/Auth';
 import './App.css';
 
-const API_URL = 'http://localhost:5000/api/todos';
+const API_URL = `http://${window.location.hostname}:5000/api/todos`;
 
 function App() {
   const [user, setUser] = useState(null);
